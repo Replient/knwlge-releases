@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
 $toolsDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
-$tarball = Join-Path $toolsDir 'knwlge-1.2.8.tgz'
+$tarball = Join-Path $toolsDir 'knwlge-1.2.9.tgz'
 $packageDir = Join-Path $toolsDir 'package'
 
 if (Test-Path -LiteralPath $packageDir) {
@@ -10,8 +10,8 @@ if (Test-Path -LiteralPath $packageDir) {
 
 Get-ChocolateyWebFile -PackageName $env:ChocolateyPackageName `
   -FileFullPath $tarball `
-  -Url 'https://github.com/Replient/knwlge-releases/releases/download/cli-v1.2.8/knwlge-1.2.8.tgz' `
-  -Checksum 'e8083a585bb64a31df778195a326e564744471c03c0eddb74474986852873f3f' `
+  -Url 'https://github.com/Replient/knwlge-releases/releases/download/cli-v1.2.9/knwlge-1.2.9.tgz' `
+  -Checksum 'a4808b7762b0044dc868f0bd1b191c07f3fdc2bc47966e8d65effb801e21ba0b' `
   -ChecksumType 'sha256'
 
 # The release is a gzipped tar that holds every runtime dependency: the first pass yields the tar, the second its files.
